@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "id": "gmx4pab4ql9mm",
+  "people": {
+    "to": "Sema",
+    "from": "Natnot",
+    "nickname": "Semot",
+    "date": "2022-05-11"
+  },
+  "occasion": "ldr",
+  "theme": {
+    "burgundy": "#4A1428",
+    "wine": "#681F38",
+    "cherry": "#35101F",
+    "rose": "#B77C89",
+    "cream": "#F3E8D8",
+    "gold": "#C6A46A",
+    "brown": "#72534B",
+    "lamp": "#F4CB86"
+  },
+  "room": {
+    "view": "city",
+    "image": "",
+    "moon": "crescent",
+    "stars": true,
+    "curtains": true
+  },
+  "characters": {
+    "from": {
+      "skin": "#E9C7A8",
+      "hair": "short",
+      "hairColor": "#3F231F",
+      "outfit": "shirt",
+      "outfitColor": "#F3E8D8",
+      "accessory": "none"
+    },
+    "to": {
+      "skin": "#E9C7A8",
+      "hair": "long",
+      "hairColor": "#210914",
+      "outfit": "dress",
+      "outfitColor": "#af5569",
+      "accessory": "flower"
+    }
+  },
+  "cover": {
+    "lead": "To sema",
+    "sign": "dari Nath",
+    "image": ""
+  },
+  "label": {
+    "title": "Sem Buble",
+    "a": "Side A",
+    "b": "Side B"
+  },
+  "music": {
+    "file": "",
+    "name": ""
+  },
+  "opening": {
+    "line": ""
+  },
+  "needle": {
+    "title": "Lets hear some jazz",
+    "hint": "Put the needle to the disk!"
+  },
+  "roam": {
+    "title": "PELAN PELANNNN",
+    "hint": "Turn the disk slowly ",
+    "left": "Masih ada {sisa} tempat yang belum menyala."
+  },
+  "scenes": [
+    {
+      "kind": "windows",
+      "name": "Grand Indonesia",
+      "hint": "Tap the windows!",
+      "title": "Our FIRST DATE!",
+      "photo": "assets/media/media-1.jpg",
+      "message": "very anxious back then because turns out you looked so gorgeous that night "
+    },
+    {
+      "kind": "stars",
+      "name": "3am ",
+      "hint": "Sambungin bintangnya yaa!",
+      "title": "Stars Cant Shine as Bright as YOU!",
+      "photo": "assets/media/media-2.jpg",
+      "message": "You looked as beautiful as stars in the night "
+    },
+    {
+      "kind": "photo",
+      "name": "Photobooth ",
+      "hint": "Fotonya sobek. Geser tiap potongan ke tempatnya.",
+      "title": "we looked cute here",
+      "photo": "assets/media/media-3.jpg",
+      "message": "Every pictures looked like we were in love"
+    },
+    {
+      "kind": "quiz",
+      "name": "Mini QUIZ",
+      "hint": "ANSWER CORRECTLY!",
+      "title": "I will always love you sem,",
+      "photo": "assets/media/media-4.jpg",
+      "question": "who said i love you first ",
+      "answers": [
+        {
+          "text": "Natnot",
+          "reply": "BETULLLLL",
+          "correct": true
+        },
+        {
+          "text": "Sema",
+          "reply": "TENOT",
+          "correct": true
+        }
+      ],
+      "message": "Thankyou for choosing me..."
+    },
+    {
+      "kind": "candles",
+      "name": "Make a Wish",
+      "hint": "Make a wish and hold the screen!",
+      "title": "May your wishes came true",
+      "photo": "assets/media/media-5.jpg",
+      "message": "Mine wishes for us to stay together forever"
+    }
+  ],
+  "finale": {
+    "title": "Now we dance",
+    "hint": "dance to the music "
+  },
+  "surprises": [
+    {
+      "on": true,
+      "trigger": "moon",
+      "text": "Kamu sentuh bulannya. Di sini dia memang digantung rendah supaya kamu sampai.",
+      "image": ""
+    },
+    {
+      "on": true,
+      "trigger": "band",
+      "text": "Band ini dibayar dengan remah kue. Tolong jangan bilang siapa-siapa.",
+      "image": ""
+    },
+    {
+      "on": true,
+      "trigger": "spin",
+      "text": "Pelan-pelan, {nickname}. Aku pusing.",
+      "image": ""
+    },
+    {
+      "on": true,
+      "trigger": "couple",
+      "text": "Mereka belum tahu kalau sebentar lagi bertemu.",
+      "image": ""
+    }
+  ],
+  "sideB": {
+    "title": "Side B?",
+    "hint": "hmmm whats this side?",
+    "letterHint": "senternya diarahin yaa",
+    "letter": "{nickname},\n\nThank you for choosing me, you are the purest and kindest soul ive ever met. May wishes came true, i love you with my whole heart. \n\n\nSent from iphone\n{from}",
+    "voice": "assets/media/media-6.mp3",
+    "question": "Should we have a dance session later?",
+    "answers": [
+      {
+        "text": "Yes",
+        "reply": "Hold my hand"
+      },
+      {
+        "text": "Yes, as long as you dont stop onto my feet",
+        "reply": "Im not promise, but ill try "
+      }
+    ]
+  },
+  "ui": {
+    "pullSound": "Tarik, dengan suara",
+    "pullQuiet": "Tanpa suara",
+    "needle": "Turunkan jarumnya",
+    "soundOn": "Nyalakan suara",
+    "enter": "Masuk",
+    "again": "Lihat lagi",
+    "back": "Kembali",
+    "done": "Sudah menyala.",
+    "keep": "Simpan kenangan ini",
+    "flip": "Balik piringannya",
+    "restart": "Ulang dari awal",
+    "openLetter": "Buka suratnya",
+    "lights": "Nyalakan semua lampu",
+    "askNext": "Ada satu pertanyaan lagi",
+    "dance": "Kembali berdansa",
+    "close": "Simpan rahasianya",
+    "windows": "Nyalakan satu jendela",
+    "rain": "Buka payungnya sedikit",
+    "photo": "Susun fotonya",
+    "piece": "Pasangkan satu potongan",
+    "candles": "Tiup satu lilin",
+    "stars": "Sambungkan satu bintang",
+    "band0": "Kucing pemain bas ikut bermain.",
+    "band1": "Kelinci pemain brush ikut bermain.",
+    "band2": "Tikus pianis ikut bermain.",
+    "band3": "Burung peniup terompet ikut bermain.",
+    "band4": "Rubah pemain gitar ikut bermain.",
+    "band5": "Katak pemain vibrafon ikut bermain."
+  }
+}

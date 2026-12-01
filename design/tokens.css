@@ -1,0 +1,6 @@
+:root {
+  --burgundy: #4A1428; --wine: #681F38; --cherry: #35101F; --rose: #B77C89; --cream: #F3E8D8;
+  --gold: #C6A46A; --brown: #72534B; --lamp: #F4CB86; --ink: #230815; --shade: 53 16 31; --glow: #752e45;
+  --serif: "Gloock", Georgia, serif; --hand: "Reenie Beanie", "Segoe Print", cursive; --sans: "Albert Sans", system-ui, sans-serif;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
